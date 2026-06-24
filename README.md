@@ -1,10 +1,10 @@
  # Lab7Web-Semester4
-
-**Nama : Maulana Malik Ibrahim**
-**NIM : 312410185**
-**Kelas : TI24 A.2**
-**Mata Kuliah : Pemrograman Web2**
-**Dosen : Agung Nugroho, S.Kom., M.Kom.**
+ 
+ - **Nama : Maulana Malik Ibrahim**
+ - **NIM : 312410185**
+ - **Kelas : TI24 A.2**
+ - **Mata Kuliah : Pemrograman Web2**
+ - **Dosen : Agung Nugroho, S.Kom., M.Kom.**
 
 ---
 
